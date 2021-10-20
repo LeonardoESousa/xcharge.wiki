@@ -58,9 +58,9 @@ forster   = Forster(Rf=radii,life=lifetimes,mu=mus)
 Even simpler, we initiate the fluorescence through
 
 ```python
-flourescence     = Fluor(life=lifetimes)
+fluorescence     = Fluor(life=lifetimes)
 ```
-Done! We had finished to initialize our rates. Now, we must add them to the processes dictionaries. Quite generally, Xcharge's inputs will have the following dictionaries:
+Done! We had finished the initialization of the rates. Now, we must add them to the processes dictionaries. Quite generally, Xcharge's inputs will have the following dictionaries:
 
 ```python
 processes = {'singlet':[], 'triplet':[], 'electron':[],'hole':[]}
@@ -70,11 +70,11 @@ You must fill both according to the rates initialized. Intermolecular rates (suc
 
 ```python
 processes = {'singlet':[forster], 'triplet':[], 'electron':[],'hole':[]}
-monomolecular = {'singlet':[fluor],'triplet':[],'electron':[],'hole':[]}
+monomolecular = {'singlet':[fluorescence],'triplet':[],'electron':[],'hole':[]}
 ```
 
 ### Choose a Morphology
-Xcharge allow an extensive range of possibilities regarding morphology. Here, we will create a crystal with randomized site's creation. Each lattice's shape has its own parameters. In our case, the morphology.Lattice() object is initialized through four parameters: the number of sites, the unit cell vector, the disorder vector and the composition array. Once each of these parameters is setted, one may simply call the object
+Xcharge allows an extensive range of possibilities regarding morphology. Here, we will create a crystal with randomized site's creation. Each lattice's shape has its own parameters. In our case, the morphology.Lattice() object is initialized through four parameters: the number of sites, the unit cell vector, the disorder vector and the composition array. Once each of these parameters is setted, one may simply call the object
 
 ```python
 num_sites         = 100             #number of sites of the lattice
@@ -85,3 +85,6 @@ lattice_func      = morphology.Lattice(num_sites,displacement,disorder,compositi
 ```
 Further discussion regarding morphology.Lattice() and any other available morphology is provided here.
 
+### Setting up the Energies
+
+### Particle Creation
