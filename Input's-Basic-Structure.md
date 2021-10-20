@@ -74,7 +74,7 @@ monomolecular = {'singlet':[fluorescence],'triplet':[],'electron':[],'hole':[]}
 ```
 
 ### Choose a Morphology
-Xcharge allows an extensive range of possibilities regarding morphology. Here, we will create a crystal with randomized site's creation. Each lattice's shape has its own parameters. In our case, the morphology.Lattice() object is initialized through four parameters: the number of sites, the unit cell vector, the disorder vector and the composition array. Once each of these parameters is setted, one may simply call the object
+Xcharge allows an extensive range of possibilities regarding morphology. Here, we will create a crystal with a random composition. Each lattice's shape has its own parameters. In our case, the morphology.Lattice() object is initialized through four parameters: the number of sites, the unit cell vector, the disorder vector and the composition array. Once each of these parameters is setted, one may simply call the object
 
 ```python
 num_sites         = 100             #number of sites of the lattice
