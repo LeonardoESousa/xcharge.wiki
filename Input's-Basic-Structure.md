@@ -14,7 +14,7 @@ Regardless of the task in mind, all inputs must have this structure. Comprehensi
 
 ## Walk-through Example
 ### Basic Parameters
-For simplicity, lets simulate excitons singlets over a crystal. First, we shall set up the basic parameters. Their meaning are self-explanatory.
+For simplicity, lets simulate singlet excitons over a crystal. First, we shall set up the basic parameters. Their meaning are self-explanatory.
 
 
 ```python
