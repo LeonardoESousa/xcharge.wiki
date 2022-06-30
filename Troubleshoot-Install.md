@@ -9,7 +9,7 @@ Command "python setup.py egg_info" failed with error code 1 in ...
 Update your pip through
 
 ```bash
-python -m pip install --upgrade pip
+python3 -m pip install --upgrade pip
 ```
 
 then, try install again
