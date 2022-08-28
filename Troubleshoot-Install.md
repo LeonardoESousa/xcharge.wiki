@@ -12,7 +12,7 @@ Update your pip through
 python3 -m pip install --upgrade pip
 ```
 
-then, try install again
+then, install again
 
 ## 2. Pillow error
 
@@ -28,4 +28,4 @@ install the libraries typing
 sudo apt install libjpeg8-dev zlib1g-dev
 ```
  
-then, try install again
+then, install again
